@@ -1,0 +1,1480 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Jareth Mateo - Beyond the Future. Mi visión, objetivos y futuro soñado.">
+
+    <title>Jareth — Beyond the Future</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Three.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+
+    <!-- =========================================
+         FONDO
+    ========================================== -->
+
+    <div class="background">
+        <div class="grid"></div>
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+    </div>
+
+
+    <!-- =========================================
+         NAVEGACIÓN
+    ========================================== -->
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="#inicio" class="logo">
+                <span class="logo-symbol">&lt;/&gt;</span>
+                <span>JARETH</span>
+            </a>
+
+            <div class="nav-links">
+
+                <a href="#inicio" data-i18n="nav.home">
+                    Inicio
+                </a>
+
+                <a href="#historia" data-i18n="nav.about">
+                    Mi historia
+                </a>
+
+                <a href="#vision" data-i18n="nav.vision">
+                    Mi visión
+                </a>
+
+                <a href="#camino" data-i18n="nav.path">
+                    Mi camino
+                </a>
+
+                <a href="#legado" data-i18n="nav.legacy">
+                    Legado
+                </a>
+
+            </div>
+
+
+            <!-- Selector de idioma -->
+
+            <div class="language-selector">
+
+                <button class="language-button" id="languageButton">
+                    🌐 <span id="currentLanguage">ES</span>
+                    <span class="arrow">⌄</span>
+                </button>
+
+                <div class="language-menu" id="languageMenu">
+
+                    <button data-lang="es">
+                        🇪🇸 Español
+                    </button>
+
+                    <button data-lang="en">
+                        🇺🇸 English
+                    </button>
+
+                    <button data-lang="zh">
+                        🇨🇳 中文
+                    </button>
+
+                    <button data-lang="pt">
+                        🇧🇷 Português
+                    </button>
+
+                </div>
+
+            </div>
+
+            <button class="menu-toggle" id="menuToggle">
+                ☰
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+
+        <!-- =========================================
+             HERO
+        ========================================== -->
+        <section class="hero" id="inicio">
+
+    <!-- ESCENA 3D -->
+    <div id="hero-3d"></div>
+
+    <!-- CAPA OSCURA -->
+    <div class="hero-overlay"></div>
+
+
+    <div class="hero-content">
+
+        <span class="hero-small" data-i18n="hero.small">
+            MI FUTURO COMIENZA AQUÍ
+        </span>
+
+
+        <h1>
+
+            Jareth Mateo
+            <span>Rodriguez Mero</span>
+
+        </h1>
+
+
+        <p class="hero-description"
+           data-i18n="hero.description">
+
+            No quiero simplemente imaginar mi futuro.
+            Quiero construirlo.
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+            <a href="#vision" class="btn-primary">
+
+                <span data-i18n="hero.button">
+                    Conocer mi visión
+                </span>
+
+                <span>→</span>
+
+            </a>
+
+
+            <a href="#camino" class="btn-secondary">
+
+                <span data-i18n="hero.button2">
+                    Ver mi camino
+                </span>
+
+            </a>
+
+        </div>
+
+
+        <div class="hero-scroll">
+
+            <span data-i18n="hero.scroll">
+                DESPLAZAR PARA EXPLORAR
+            </span>
+
+            <div class="scroll-line"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- INDICADOR 3D -->
+
+    <div class="hero-status">
+
+        <span class="status-dot"></span>
+
+        <span data-i18n="hero.status">
+            SISTEMA ONLINE
+        </span>
+
+    </div>
+
+</section>
+
+
+
+
+        <!-- =========================================
+             MI HISTORIA
+        ========================================== -->
+
+        <section class="section" id="historia">
+
+            <div class="section-header">
+
+                <span class="section-number">
+                    01
+                </span>
+
+                <div>
+
+                    <span class="section-label"
+                        data-i18n="about.label">
+                        SOBRE MÍ
+                    </span>
+
+                    <h2 data-i18n="about.title">
+                        El comienzo de mi historia
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="about-grid">
+
+                <div class="about-text">
+
+                    <p class="large-text" data-i18n="about.intro">
+                        Actualmente estoy estudiando
+                        Bachillerato en Informática, una etapa
+                        que considero fundamental para comenzar
+                        a construir mi futuro.
+                    </p>
+
+                    <p data-i18n="about.text">
+                        La informática para mí no representa
+                        solamente una asignatura. Es una
+                        herramienta capaz de convertir ideas
+                        en soluciones reales y abrir puertas
+                        hacia nuevas posibilidades.
+                    </p>
+
+                    <p data-i18n="about.text2">
+                        Mi objetivo es continuar aprendiendo,
+                        llegar a la universidad y estudiar
+                        Ingeniería de Software o Sistemas para
+                        prepararme profesionalmente y convertir
+                        mis ideas en proyectos.
+                    </p>
+
+                </div>
+
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+
+                        <span>🎓</span>
+
+                        <strong>
+                            Bachillerato
+                        </strong>
+
+                        <small data-i18n="stats.education">
+                            Formación actual
+                        </small>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <span>💻</span>
+
+                        <strong>
+                            Software
+                        </strong>
+
+                        <small data-i18n="stats.area">
+                            Área profesional
+                        </small>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <span>🚀</span>
+
+                        <strong>
+                            Innovación
+                        </strong>
+
+                        <small data-i18n="stats.innovation">
+                            Mi mentalidad
+                        </small>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <span>🌎</span>
+
+                        <strong>
+                            Global
+                        </strong>
+
+                        <small data-i18n="stats.future">
+                            Mi visión
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             VISIÓN
+        ========================================== -->
+
+        <section class="section vision-section" id="vision">
+
+            <div class="section-header">
+
+                <span class="section-number">
+                    02
+                </span>
+
+                <div>
+
+                    <span class="section-label"
+                        data-i18n="vision.label">
+                        MI VISIÓN
+                    </span>
+
+                    <h2 data-i18n="vision.title">
+                        Más allá de mi propio futuro
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="vision-intro">
+
+                <p data-i18n="vision.intro">
+                    Mi sueño no consiste únicamente en
+                    alcanzar el éxito personal. Quiero
+                    construir algo capaz de crecer y generar
+                    oportunidades para otras personas.
+                </p>
+
+            </div>
+
+
+            <div class="vision-cards">
+
+
+                <article class="vision-card">
+
+                    <div class="card-icon">
+                        💼
+                    </div>
+
+                    <h3 data-i18n="vision.card1.title">
+                        Crear empleo
+                    </h3>
+
+                    <p data-i18n="vision.card1.text">
+                        Crear oportunidades para personas
+                        que necesitan una oportunidad para
+                        comenzar y construir una vida mejor.
+                    </p>
+
+                </article>
+
+
+                <article class="vision-card">
+
+                    <div class="card-icon">
+                        📚
+                    </div>
+
+                    <h3 data-i18n="vision.card2.title">
+                        Enseñar
+                    </h3>
+
+                    <p data-i18n="vision.card2.text">
+                        Crear un entorno donde las personas
+                        puedan aprender, mejorar y desarrollar
+                        nuevas habilidades.
+                    </p>
+
+                </article>
+
+
+                <article class="vision-card">
+
+                    <div class="card-icon">
+                        🌎
+                    </div>
+
+                    <h3 data-i18n="vision.card3.title">
+                        Expandirme
+                    </h3>
+
+                    <p data-i18n="vision.card3.text">
+                        Comenzar desde mi entorno y crecer
+                        hasta alcanzar diferentes lugares
+                        del mundo.
+                    </p>
+
+                </article>
+
+
+                <article class="vision-card">
+
+                    <div class="card-icon">
+                        🧬
+                    </div>
+
+                    <h3 data-i18n="vision.card4.title">
+                        Tecnología y medicina
+                    </h3>
+
+                    <p data-i18n="vision.card4.text">
+                        Explorar nuevas tecnologías que puedan
+                        contribuir al futuro de la medicina y
+                        mejorar la vida de las personas.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             CAMINO
+        ========================================== -->
+<!-- =========================================
+     MI CAMINO — LÍNEA DE TIEMPO
+========================================== -->
+
+<section class="section timeline-section" id="camino">
+
+    <div class="section-header">
+
+        <span class="section-number">04</span>
+
+        <div>
+
+            <span class="section-label" data-i18n="timeline.label">
+                MI CAMINO
+            </span>
+
+            <h2 data-i18n="timeline.title">
+                Del sueño a la realidad.
+            </h2>
+
+        </div>
+
+    </div>
+
+
+    <div class="timeline-intro">
+
+        <p data-i18n="timeline.intro">
+            No tengo todo el futuro escrito, pero sí tengo
+            una dirección. Cada etapa representa un paso
+            hacia la persona que quiero llegar a ser.
+        </p>
+
+    </div>
+
+
+    <div class="timeline">
+
+
+        <!-- =====================================
+             2026
+        ====================================== -->
+
+        <article class="timeline-item">
+
+            <div class="timeline-marker">
+
+                <span>01</span>
+
+            </div>
+
+
+            <div class="timeline-card">
+
+                <div class="timeline-year">
+                    2026
+                </div>
+
+
+                <div class="timeline-icon">
+                    🎓
+                </div>
+
+
+                <h3 data-i18n="timeline.stage1.title">
+                    Estudiante
+                </h3>
+
+
+                <p data-i18n="timeline.stage1.text">
+
+                    Actualmente estoy estudiando Bachillerato
+                    en Informática y construyendo las bases
+                    que necesito para mi futuro.
+
+                </p>
+
+
+                <div class="timeline-tags">
+
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>Python</span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- =====================================
+             UNIVERSIDAD
+        ====================================== -->
+
+        <article class="timeline-item">
+
+            <div class="timeline-marker">
+
+                <span>02</span>
+
+            </div>
+
+
+            <div class="timeline-card">
+
+                <div class="timeline-year">
+                    2027 — 2031
+                </div>
+
+
+                <div class="timeline-icon">
+                    💻
+                </div>
+
+
+                <h3 data-i18n="timeline.stage2.title">
+                    Ingeniería en Software / Sistemas
+                </h3>
+
+
+                <p data-i18n="timeline.stage2.text">
+
+                    Llegar a la universidad, profundizar
+                    mis conocimientos y aprender a crear
+                    sistemas capaces de resolver problemas
+                    reales.
+
+                </p>
+
+
+                <div class="timeline-tags">
+
+                    <span>Software</span>
+                    <span>Systems</span>
+                    <span>AI</span>
+                    <span>Databases</span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- =====================================
+             PROFESIONAL
+        ====================================== -->
+
+        <article class="timeline-item">
+
+            <div class="timeline-marker">
+
+                <span>03</span>
+
+            </div>
+
+
+            <div class="timeline-card">
+
+                <div class="timeline-year">
+                    2031+
+                </div>
+
+
+                <div class="timeline-icon">
+                    🚀
+                </div>
+
+
+                <h3 data-i18n="timeline.stage3.title">
+                    Profesional
+                </h3>
+
+
+                <p data-i18n="timeline.stage3.text">
+
+                    Entrar al mundo profesional, adquirir
+                    experiencia y aprender de personas que
+                    compartan mi pasión por la tecnología.
+
+                </p>
+
+
+                <div class="timeline-tags">
+
+                    <span>Experience</span>
+                    <span>Projects</span>
+                    <span>Leadership</span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- =====================================
+             EMPRESA
+        ====================================== -->
+
+        <article class="timeline-item">
+
+            <div class="timeline-marker">
+
+                <span>04</span>
+
+            </div>
+
+
+            <div class="timeline-card timeline-highlight">
+
+                <div class="timeline-year">
+                    2035+
+                </div>
+
+
+                <div class="timeline-icon">
+                    🏢
+                </div>
+
+
+                <h3 data-i18n="timeline.stage4.title">
+                    Crear mi empresa
+                </h3>
+
+
+                <p data-i18n="timeline.stage4.text">
+
+                    Crear una empresa tecnológica que no
+                    solamente busque crecer, sino también
+                    generar oportunidades de trabajo y
+                    ayudar a otras personas a construir
+                    una vida digna.
+
+                </p>
+
+
+                <div class="timeline-tags">
+
+                    <span>Business</span>
+                    <span>Innovation</span>
+                    <span>Jobs</span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- =====================================
+             EXPANSIÓN
+        ====================================== -->
+
+        <article class="timeline-item">
+
+            <div class="timeline-marker">
+
+                <span>05</span>
+
+            </div>
+
+
+            <div class="timeline-card">
+
+                <div class="timeline-year">
+                    2040+
+                </div>
+
+
+                <div class="timeline-icon">
+                    🌎
+                </div>
+
+
+                <h3 data-i18n="timeline.stage5.title">
+                    Expansión internacional
+                </h3>
+
+
+                <p data-i18n="timeline.stage5.text">
+
+                    Llevar mis proyectos más allá de mi
+                    entorno, expandir la empresa y trabajar
+                    con personas de diferentes partes
+                    del mundo.
+
+                </p>
+
+
+                <div class="timeline-tags">
+
+                    <span>Global</span>
+                    <span>Technology</span>
+                    <span>Expansion</span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- =====================================
+             MEDICINA
+        ====================================== -->
+
+        <article class="timeline-item">
+
+            <div class="timeline-marker">
+
+                <span>06</span>
+
+            </div>
+
+
+            <div class="timeline-card timeline-medical">
+
+                <div class="timeline-year">
+                    FUTURO
+                </div>
+
+
+                <div class="timeline-icon">
+                    🧬
+                </div>
+
+
+                <h3 data-i18n="timeline.stage6.title">
+                    Tecnología + Medicina
+                </h3>
+
+
+                <p data-i18n="timeline.stage6.text">
+
+                    Explorar la unión entre tecnología,
+                    inteligencia artificial y medicina para
+                    ayudar a desarrollar soluciones que
+                    permitan mejorar la salud y la calidad
+                    de vida de las personas.
+
+                </p>
+
+
+                <div class="timeline-tags">
+
+                    <span>AI</span>
+                    <span>Biotechnology</span>
+                    <span>Healthcare</span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- =====================================
+             LEGADO
+        ====================================== -->
+
+        <article class="timeline-item">
+
+            <div class="timeline-marker">
+
+                <span>07</span>
+
+            </div>
+
+
+            <div class="timeline-card timeline-legacy">
+
+                <div class="timeline-year">
+                    FINAL
+                </div>
+
+
+                <div class="timeline-icon">
+                    👨‍👩‍👧‍👦
+                </div>
+
+
+                <h3 data-i18n="timeline.stage7.title">
+                    Mi legado
+                </h3>
+
+
+                <p data-i18n="timeline.stage7.text">
+
+                    Cuando llegue el momento de retirarme,
+                    quiero poder descansar junto a mi
+                    familia y enseñar a mis hijos el valor
+                    del trabajo, la confianza y la
+                    perseverancia.
+
+                </p>
+
+
+                <div class="timeline-quote"
+                     data-i18n="timeline.quote">
+
+                    "El futuro que soñé también será la
+                    oportunidad de alguien más."
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+        <!-- =========================================
+             OBJETIVOS
+        ========================================== -->
+
+        <section class="section goals-section">
+
+            <div class="section-header">
+
+                <span class="section-number">
+                    04
+                </span>
+
+                <div>
+
+                    <span class="section-label"
+                        data-i18n="goals.label">
+                        OBJETIVOS
+                    </span>
+
+                    <h2 data-i18n="goals.title">
+                        Lo que quiero alcanzar
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="goals-grid">
+
+
+                <article class="goal-card">
+
+                    <span class="goal-number">
+                        01
+                    </span>
+
+                    <div>
+                        <h3 data-i18n="goals.short.title">
+                            Corto plazo
+                        </h3>
+
+                        <ul>
+
+                            <li data-i18n="goals.short.1">
+                                Terminar el bachillerato
+                            </li>
+
+                            <li data-i18n="goals.short.2">
+                                Mejorar mis habilidades
+                            </li>
+
+                            <li data-i18n="goals.short.3">
+                                Aprender programación
+                            </li>
+
+                        </ul>
+                    </div>
+
+                </article>
+
+
+                <article class="goal-card">
+
+                    <span class="goal-number">
+                        02
+                    </span>
+
+                    <div>
+                        <h3 data-i18n="goals.medium.title">
+                            Mediano plazo
+                        </h3>
+
+                        <ul>
+
+                            <li data-i18n="goals.medium.1">
+                                Estudiar una ingeniería
+                            </li>
+
+                            <li data-i18n="goals.medium.2">
+                                Crear proyectos
+                            </li>
+
+                            <li data-i18n="goals.medium.3">
+                                Obtener experiencia
+                            </li>
+
+                        </ul>
+                    </div>
+
+                </article>
+
+
+                <article class="goal-card">
+
+                    <span class="goal-number">
+                        03
+                    </span>
+
+                    <div>
+                        <h3 data-i18n="goals.long.title">
+                            Largo plazo
+                        </h3>
+
+                        <ul>
+
+                            <li data-i18n="goals.long.1">
+                                Crear mi empresa
+                            </li>
+
+                            <li data-i18n="goals.long.2">
+                                Generar empleo
+                            </li>
+
+                            <li data-i18n="goals.long.3">
+                                Expandirme internacionalmente
+                            </li>
+
+                        </ul>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+<!-- =========================================
+     HABILIDADES
+========================================== -->
+
+<section class="section skills-section" id="habilidades">
+
+    <div class="section-header">
+
+        <span class="section-number">05</span>
+
+        <div>
+            <span class="section-label" data-i18n="skills.label">
+                HABILIDADES
+            </span>
+
+            <h2 data-i18n="skills.title">
+                Lo que estoy construyendo
+            </h2>
+        </div>
+
+    </div>
+
+
+    <div class="skills-layout">
+
+        <div class="skills-intro">
+
+            <p data-i18n="skills.intro">
+                Cada habilidad que aprendo representa una
+                pieza más de la persona que quiero llegar a ser.
+            </p>
+
+            <div class="skill-progress">
+
+                <div class="skill-info">
+                    <span>HTML / CSS</span>
+                    <span>85%</span>
+                </div>
+
+                <div class="progress-bar">
+                    <span style="--progress: 85%"></span>
+                </div>
+
+            </div>
+
+
+            <div class="skill-progress">
+
+                <div class="skill-info">
+                    <span>JavaScript</span>
+                    <span>70%</span>
+                </div>
+
+                <div class="progress-bar">
+                    <span style="--progress: 70%"></span>
+                </div>
+
+            </div>
+
+
+            <div class="skill-progress">
+
+                <div class="skill-info">
+                    <span>Python</span>
+                    <span>65%</span>
+                </div>
+
+                <div class="progress-bar">
+                    <span style="--progress: 65%"></span>
+                </div>
+
+            </div>
+
+
+            <div class="skill-progress">
+
+                <div class="skill-info">
+                    <span>Creatividad</span>
+                    <span>90%</span>
+                </div>
+
+                <div class="progress-bar">
+                    <span style="--progress: 90%"></span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="skills-cards">
+
+            <div class="skill-card">
+                <span>💻</span>
+                <h3 data-i18n="skills.card1.title">
+                    Programación
+                </h3>
+                <p data-i18n="skills.card1.text">
+                    Convertir ideas en sistemas y aplicaciones.
+                </p>
+            </div>
+
+
+            <div class="skill-card">
+                <span>🧠</span>
+                <h3 data-i18n="skills.card2.title">
+                    Pensamiento
+                </h3>
+                <p data-i18n="skills.card2.text">
+                    Buscar soluciones y aprender de los errores.
+                </p>
+            </div>
+
+
+            <div class="skill-card">
+                <span>🚀</span>
+                <h3 data-i18n="skills.card3.title">
+                    Innovación
+                </h3>
+                <p data-i18n="skills.card3.text">
+                    Crear nuevas ideas para problemas reales.
+                </p>
+            </div>
+
+
+            <div class="skill-card">
+                <span>👑</span>
+                <h3 data-i18n="skills.card4.title">
+                    Liderazgo
+                </h3>
+                <p data-i18n="skills.card4.text">
+                    Aprender a dirigir y trabajar con personas.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     TECNOLOGÍA + MEDICINA
+========================================== -->
+
+<section class="future-tech">
+
+    <div class="future-tech-content">
+
+        <div class="section-header">
+
+            <span class="section-number">06</span>
+
+            <div>
+                <span class="section-label" data-i18n="tech.label">
+                    FUTURO
+                </span>
+
+                <h2 data-i18n="tech.title">
+                    Tecnología × Medicina
+                </h2>
+            </div>
+
+        </div>
+
+
+        <p class="tech-description"
+           data-i18n="tech.description">
+
+            Uno de mis sueños es explorar la unión entre
+            tecnología y medicina para ayudar a crear
+            soluciones capaces de mejorar la vida de las
+            personas.
+
+        </p>
+
+
+        <div class="tech-system">
+
+            <div class="tech-node">
+
+                <span>💻</span>
+
+                <strong data-i18n="tech.node1">
+                    Software
+                </strong>
+
+            </div>
+
+
+            <div class="tech-connection"></div>
+
+
+            <div class="tech-node">
+
+                <span>🤖</span>
+
+                <strong data-i18n="tech.node2">
+                    Inteligencia Artificial
+                </strong>
+
+            </div>
+
+
+            <div class="tech-connection"></div>
+
+
+            <div class="tech-node">
+
+                <span>🧬</span>
+
+                <strong data-i18n="tech.node3">
+                    Biotecnología
+                </strong>
+
+            </div>
+
+
+            <div class="tech-connection"></div>
+
+
+            <div class="tech-node highlight">
+
+                <span>❤️</span>
+
+                <strong data-i18n="tech.node4">
+                    Salud
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     FUTURO EMPRESARIAL
+========================================== -->
+
+<section class="section company-section">
+
+    <div class="section-header">
+
+        <span class="section-number">07</span>
+
+        <div>
+
+            <span class="section-label" data-i18n="company.label">
+                MI EMPRESA
+            </span>
+
+            <h2 data-i18n="company.title">
+                Una empresa con propósito
+            </h2>
+
+        </div>
+
+    </div>
+
+
+    <div class="company-vision">
+
+        <div class="company-main">
+
+            <div class="company-logo-future">
+                J<span>×</span>R
+            </div>
+
+            <span class="company-tag"
+                  data-i18n="company.tag">
+                FUTURO
+            </span>
+
+            <h3 data-i18n="company.mainTitle">
+                Tecnología para construir oportunidades.
+            </h3>
+
+            <p data-i18n="company.description">
+
+                Quiero construir una empresa que no solamente
+                busque crecer económicamente, sino que también
+                sea capaz de generar empleo, conocimiento,
+                innovación y oportunidades.
+
+            </p>
+
+        </div>
+
+
+        <div class="company-pillars">
+
+            <div class="pillar">
+
+                <span>01</span>
+
+                <div>
+                    <strong data-i18n="company.pillar1.title">
+                        Tecnología
+                    </strong>
+
+                    <p data-i18n="company.pillar1.text">
+                        Crear soluciones digitales.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="pillar">
+
+                <span>02</span>
+
+                <div>
+                    <strong data-i18n="company.pillar2.title">
+                        Personas
+                    </strong>
+
+                    <p data-i18n="company.pillar2.text">
+                        Crear oportunidades.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="pillar">
+
+                <span>03</span>
+
+                <div>
+                    <strong data-i18n="company.pillar3.title">
+                        Innovación
+                    </strong>
+
+                    <p data-i18n="company.pillar3.text">
+                        Pensar más allá de lo conocido.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="pillar">
+
+                <span>04</span>
+
+                <div>
+                    <strong data-i18n="company.pillar4.title">
+                        Impacto
+                    </strong>
+
+                    <p data-i18n="company.pillar4.text">
+                        Crear algo que beneficie al mundo.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     VISIÓN MUNDIAL
+========================================== -->
+<section class="vision-global" id="vision">
+    <div class="vision-content">
+        <span class="section-label">VISIÓN GLOBAL</span>
+
+        <h2>Una visión <span>sin fronteras.</span></h2>
+
+        <p>
+            Lo que comienza como un sueño personal puede convertirse
+            en una idea capaz de cruzar fronteras.
+        </p>
+    </div>
+
+    <!-- Mapa mundial -->
+    <div class="world-map">
+        <canvas id="worldCanvas"></canvas>
+    </div>
+</section>
+
+        <!-- =========================================
+             LEGADO
+        ========================================== -->
+
+        <section class="legacy" id="legado">
+
+            <div class="legacy-content">
+
+                <span class="section-label"
+                    data-i18n="legacy.label">
+                    MI LEGADO
+                </span>
+
+                <h2 data-i18n="legacy.title">
+                    ¿Qué quiero dejar cuando todo termine?
+                </h2>
+
+                <p data-i18n="legacy.text">
+                    Quiero que mi nombre no sea recordado
+                    solamente por lo que construí, sino por
+                    las personas que ayudé a construir su
+                    propio futuro.
+                </p>
+
+
+                <div class="legacy-path">
+
+                    <span>🏢</span>
+                    <i></i>
+                    <span>🌎</span>
+                    <i></i>
+                    <span>❤️</span>
+                    <i></i>
+                    <span>🌳</span>
+
+                </div>
+
+
+                <p class="family-text"
+                    data-i18n="legacy.family">
+
+                    Después de alcanzar mis objetivos, quiero
+                    disfrutar una vida tranquila junto a mi
+                    familia, rodeado de naturaleza y enseñar
+                    a mis hijos el valor del trabajo, la
+                    confianza y la perseverancia.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-logo">
+            &lt;/&gt; JARETH
+        </div>
+
+        <p data-i18n="footer.text">
+            Construyendo hoy el futuro que quiero vivir mañana.
+        </p>
+
+        <span>
+            © 2026 Jareth Mateo Rodriguez Mero
+        </span>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
